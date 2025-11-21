@@ -1,0 +1,13 @@
+# Ignore virtual environment
+__pycache__/
+*.pyc
+
+venv/
+env/
+
+data/Images/*    # <-- IMPORTANT (don’t upload dataset)
+gradcam/*         # don't upload heatmaps
+*.pth            # don't upload trained model
+
+.ipynb_checkpoints/
+
